@@ -5,7 +5,7 @@ locals {
   region     = data.aws_region.current.region
 
   eks = {
-    name = "main"
+    name = "MaIn"
 
     version    = var.eks_version
     subnet_ids = var.eks_subnet_ids

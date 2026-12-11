@@ -4,7 +4,7 @@ locals {
   namespace = "${local.org}-${local.project}"
 
   # 앱 목록. apps/{앱}(소스) · ECR {namespace}-ecr-{앱}(이미지) · k8s/apps/{앱}(배포)이 같은 이름으로 대응한다
-  apps = ["gallery", "thumbnail"]
+  apps = ["gallery"]
 
   # 환경(dev · prod)이 공용으로 사용하는 리소스. 이미지는 한 번 빌드해 모든 환경에 같은 이미지를 배포한다
   ecr = {
