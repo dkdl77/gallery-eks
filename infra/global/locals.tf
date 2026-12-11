@@ -4,8 +4,8 @@ locals {
   namespace = "${local.org}-${local.project}"
 
   github = {
-    owner    = "{GITHUB_ACCOUNT_NAME}"
-    owner_id = "{GITHUB_ACCOUNT_ID}"
+    owner    = "dkdl77"
+    owner_id = "199536229"
 
     # repo     = "gallery-ec2"
     # repo_id  = "0000000000"
