@@ -86,7 +86,7 @@ resource "terraform_data" "eks_gateway_api" {
 
 #
 # 클러스터 관리자 (kubectl 접근)
-
+#
 resource "aws_eks_access_entry" "admin" {
   count = length(local.eks.access_admin.principal_arns)
 
