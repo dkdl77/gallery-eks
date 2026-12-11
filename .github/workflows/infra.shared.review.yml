@@ -91,7 +91,7 @@ jobs:
           
       - name: Terraform Init
         working-directory: ${{ env.WORKING_DIR }}
-        run: terraform init -input=false
+        run: terraform init -input=false -backend-config="env.dev.backend.hcl"
 
       - name: Terraform Plan
         id: plan
