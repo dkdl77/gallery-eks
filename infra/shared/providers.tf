@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    # bucket       = "tf-core-gallery-tfstate-{UNIQUE-S3BUCKET-PREFIX}"
+    bucket       = "tf-core-gallery-tfstate-kdt24"
     key          = "eks/shared/terraform.tfstate"
     region       = "ap-northeast-2"
     encrypt      = true
